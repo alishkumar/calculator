@@ -18,11 +18,11 @@
 ## Screenshots
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/alishkumar/Calculator/main/Calculator/Resources/screenshots/1.png" width="250" alt="Light Theme" />
+  <img src="https://raw.githubusercontent.com/alishkumar/Calculator/main/Calculator/Resources/screenshots/1.PNG" width="250" alt="Light Theme" />
   &nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/alishkumar/Calculator/main/Calculator/Resources/screenshots/2.png" width="250" alt="Light Theme with Computation" />
+  <img src="https://raw.githubusercontent.com/alishkumar/Calculator/main/Calculator/Resources/screenshots/2.PNG" width="250" alt="Light Theme with Computation" />
   &nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/alishkumar/Calculator/main/Calculator/Resources/screenshots/3.png" width="250" alt="Dark Theme" />
+  <img src="https://raw.githubusercontent.com/alishkumar/Calculator/main/Calculator/Resources/screenshots/3.PNG" width="250" alt="Dark Theme" />
 </p>
 
 <p align="center">
